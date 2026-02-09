@@ -1,9 +1,9 @@
 <!--
 Name: Xavier Trott
-File: Assigment2_Schedule.html
-Date: 8 Febuary 2026
+File: Assignment2_Schedule.html
+Date: 8 February 2026
 Description: Making a basic webpage to display my college schedule
---> 
+-->
 
 <!DOCTYPE html>
 <html lang="en">
@@ -14,6 +14,99 @@ Description: Making a basic webpage to display my college schedule
 <body>
 
     <h1>Weekly Schedule</h1>
+
+    <table>
+        <caption>Weekly Schedule (Monday to Friday, 8:00 AM – 9:00 PM)</caption>
+
+        <thead>
+            <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Monday</th>
+                <th scope="col">Tuesday</th>
+                <th scope="col">Wednesday</th>
+                <th scope="col">Thursday</th>
+                <th scope="col">Friday</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th scope="row">8:00 – 9:00</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <th scope="row">9:00 – 10:00</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <th scope="row">10:00 – 12:00</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td rowspan="2">COMP 1218<br>Lecture<br>C306</td>
+                <td rowspan="2">INFT 1205<br>Lab<br>H218</td>
+            </tr>
+
+            <tr>
+                <th scope="row">12:00 – 2:00</th>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <th scope="row">2:00 – 4:00</th>
+                <td></td>
+                <td rowspan="2">INFT 1205<br>Lab<br>H218</td>
+                <td rowspan="2">COMP 1218<br>Lab<br>C224</td>
+                <td></td>
+                <td rowspan="2">INFR 2810U<br>Lecture<br>OFF1</td>
+            </tr>
+
+            <tr>
+                <th scope="row">4:00 – 5:00</th>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <th scope="row">5:00 – 6:00</th>
+                <td rowspan="2">COSC 1200<br>Lecture<br>C306</td>
+                <td rowspan="2">COSC 1200<br>Lecture<br>C138</td>
+                <td rowspan="2">COSC 1200<br>Lab<br>C138</td>
+                <td rowspan="2">COMP 1219<br>Lecture<br>C309</td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <th scope="row">6:00 – 7:00</th>
+                <td rowspan="2">INFT 1206<br>Lecture<br>C224</td>
+            </tr>
+
+            <tr>
+                <th scope="row">7:00 – 8:00</th>
+                <td>COMP 1219<br>Lecture<br>C138</td>
+                <td>INFT 1206<br>Lab<br>SW213</td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <th scope="row">8:00 – 9:00</th>
+                <td colspan="5">Study / Homework / Free Time</td>
+            </tr>
+        </tbody>
+    </table>
 
 </body>
 </html>
