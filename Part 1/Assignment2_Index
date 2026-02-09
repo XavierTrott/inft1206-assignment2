@@ -11,7 +11,7 @@ Description:
     <meta charset="UTF-8">
 
     <title>Toronto Raptors Basketball</title>
-    
+
 </head>
 <body>
 
@@ -21,6 +21,13 @@ Description:
     The Toronto Raptors are a professional basketball team based in Toronto, Canada.
     They compete in the NBA as part of the Eastern Conference and were founded in 1995.
     </p>
+
+    <img src="images/raptors_logo.png" alt="Toronto Raptors logo" style="max-width:100%; height:auto;">
+    <img src="images/raptors_team.jpeg" alt="Toronto Raptors team photo" style="max-width:100%; height:auto;">
+    <img src="images/raptors_arena.jpg" alt="Scotiabank Arena" style="max-width:100%; height:auto;">
+    <img src="images/raptors_player.jpg" alt="Raptors game action" style="max-width:100%; height:auto;">
+    <img src="images/raptors_champion.jpg" alt="Raptors championship celebration" style="max-width:100%; height:auto;">
+
 
 </body>
 </html>
